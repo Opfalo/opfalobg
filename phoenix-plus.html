@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phoenix+ Мултиполярна радиочестота | Опфало България</title>
-    <meta name="description" content="Професионален апарат за мултиполярна радиочестота Phoenix+ от Ópphalo. Неоперативен лифтинг, стимулиране на колаген и стягане на кожата на лице и тяло.">
+    <title>Phoenix+ (RF500+) - Мултифункционална Радиочестота, Диатермия и Фотостимулация | Опфало България</title>
+    <meta name="description" content="Професионален апарат Phoenix+ (RF500) от Ópphalo за капацитивна и резистивна диатермия, биполярна радиочестота и LED фотостимулация. Програми за лице, тяло и скалп. Продажба, наем и сервиз.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.opfalo.com/phoenix-plus.html">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="canonical" href="https://opfalo.com">
+    <link rel="stylesheet" href="https://cloudflare.com">
     <style>
         body { background-color: #020617; color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; scroll-behavior: smooth; }
         a { text-decoration: none; transition: all 0.2s; }
@@ -26,39 +26,67 @@
 
         /* ОСНОВЕН БЛОК ПРОДУКТ */
         .product-container { max-width: 1200px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; }
-        .product-img-box { background-color: #ffffff; border-radius: 16px; padding: 30px; display: flex; align-items: center; justify-content: center; border: 1px solid #1e293b; min-height: 400px; }
-        .product-img-box img { max-width: 100%; max-height: 400px; object-fit: contain; }
+        .product-img-box { background-color: #ffffff; border-radius: 16px; padding: 30px; display: flex; align-items: center; justify-content: center; border:1px solid #1e293b; min-height: 420px; }
+        .product-img-box img { max-width: 100%; max-height: 420px; object-fit: contain; }
         
-        .product-info h1 { font-size: 36px; font-weight: 800; color: white; margin: 0 0 10px 0; }
-        .product-badge { display: inline-block; padding: 4px 12px; background-color: rgba(6, 182, 212, 0.1); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 9999px; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 20px; }
-        .product-info p { color: #94a3b8; font-size: 15px; line-height: 1.7; margin-bottom: 25px; text-align: justify; }
+        .product-info h1 { font-size: 36px; font-weight: 800; color: white; margin: 0 0 12px 0; line-height: 1.2; }
+        .product-badge { display: inline-block; padding: 4px 12px; background-color: rgba(6, 182, 212, 0.1); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 9999px; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 18px; }
+        .product-info p { color: #94a3b8; font-size: 15px; line-height: 1.7; margin-bottom: 18px; text-align: justify; }
 
         /* СПЕЦИФИКАЦИИ */
-        .specs-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; background-color: #0f172a; border: 1px solid #1e293b; border-radius: 8px; overflow: hidden; }
+        .specs-table { width: 100%; border-collapse: collapse; margin: 25px 0 30px 0; background-color: #0f172a; border: 1px solid #1e293b; border-radius: 8px; overflow: hidden; }
         .specs-table tr { border-bottom: 1px solid #1e293b; }
         .specs-table tr:last-child { border-bottom: none; }
         .specs-table td { padding: 14px 20px; font-size: 14px; color: #cbd5e1; }
-        .specs-table td:first-child { font-weight: 700; color: #94a3b8; width: 40%; }
+        .specs-table td:first-child { font-weight: 700; color: #94a3b8; width: 42%; }
         .specs-table td span { color: #22d3ee; font-weight: 600; }
 
         .action-btn { display: inline-block; width: 100%; text-align: center; background: linear-gradient(to right, #06b6d4, #3b82f6); color: white; font-weight: 700; padding: 16px; border: none; border-radius: 6px; text-transform: uppercase; font-size: 14px; letter-spacing: 0.5px; box-sizing: border-box; }
         .action-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4); }
 
-        /* ДЕТАЙЛНО ОПИСАНИЕ */
-        .details-section { max-width: 1200px; margin: 60px auto; padding: 0 20px; border-top: 1px solid #1e293b; padding-top: 40px; }
-        .details-section h2 { font-size: 24px; color: white; text-transform: uppercase; margin-bottom: 25px; }
-        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        /* АКЦЕНТ БАНЕР СЪС СНИМКА */
+        .feature-wrapper { max-width: 1200px; margin: 50px auto 0 auto; padding: 0 20px; }
+        .feature-box { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1px solid #334155; border-radius: 16px; padding: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; align-items: center; }
+        .feature-img { background: #ffffff; border-radius: 12px; padding: 15px; text-align: center; }
+        .feature-img img { max-width: 100%; border-radius: 8px; display: block; margin: 0 auto; }
+        .feature-box h2 { font-size: 26px; color: white; margin: 0 0 15px 0; line-height: 1.3; }
+        .feature-box h2 span { color: #22d3ee; }
+        .feature-box p { color: #cbd5e1; font-size: 15px; line-height: 1.7; margin: 0 0 14px 0; }
+        .feature-list { list-style: none; padding: 0; margin: 15px 0 0 0; }
+        .feature-list li { color: #e2e8f0; font-size: 14.5px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .feature-list li i { color: #22d3ee; }
+
+        /* СЕКЦИИ С ИНФОРМАЦИЯ */
+        .details-section { max-width: 1200px; margin: 60px auto; padding: 40px 20px 0 20px; border-top: 1px solid #1e293b; }
+        .details-section h2 { font-size: 24px; color: white; text-transform: uppercase; margin: 0 0 12px 0; }
+        .section-subtitle { color: #94a3b8; font-size: 15px; line-height: 1.6; margin: 0 0 30px 0; max-width: 850px; }
+        
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
         .detail-card { background-color: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 25px; text-align: left; }
+        .detail-card img.uso-photo { width: 100%; height: 210px; object-fit: cover; border-radius: 8px; margin-bottom: 18px; border: 1px solid #334155; }
         .detail-card i { font-size: 28px; color: #22d3ee; margin-bottom: 15px; }
+        .detail-card .method-tag { display: inline-block; font-size: 11px; font-weight: 700; color: #22d3ee; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
         .detail-card h3 { color: white; font-size: 18px; margin: 0 0 10px 0; }
-        .detail-card p { color: #94a3b8; font-size: 13.5px; line-height: 1.5; margin: 0; }
+        .detail-card p { color: #94a3b8; font-size: 14px; line-height: 1.6; margin: 0; }
+
+        /* ГАЛЕРИЯ СНИМКИ */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 25px; }
+        .gallery-grid img { width: 100%; height: 240px; object-fit: cover; border-radius: 12px; border: 1px solid #334155; }
+
+        /* ФИНАНСИРАНЕ БАНЕР */
+        .finance-banner { max-width: 1200px; margin: 60px auto 0 auto; padding: 0 20px; }
+        .finance-inner { background: linear-gradient(90deg, #0284c7 0%, #06b6d4 100%); border-radius: 16px; padding: 35px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+        .finance-text h3 { color: white; font-size: 24px; margin: 0 0 8px 0; }
+        .finance-text p { color: #e0f2fe; font-size: 15px; margin: 0; }
+        .finance-btn { background-color: #020617; color: white; padding: 14px 28px; border-radius: 8px; font-weight: 700; font-size: 14px; text-transform: uppercase; white-space: nowrap; }
+        .finance-btn:hover { background-color: #0f172a; transform: translateY(-2px); }
 
         footer { background-color: #020617; border-top: 1px solid #1e293b; text-align: center; padding: 25px 20px; color: #64748b; font-size: 12px; margin-top: 60px; }
-@media (max-width: 768px) {
-            .top-bar { display: none; }
-            body { padding: 10px; }
+        @media (max-width: 768px) {
+            .product-info h1 { font-size: 28px; }
+            .finance-inner { padding: 25px; }
         }
-</style>
+    </style>
 </head>
 <body>
 
@@ -75,76 +103,175 @@
 
     <!-- ОСНОВЕН БЛОК ПРОДУКТ -->
     <div class="product-container">
-        <!-- Снимка -->
         <div class="product-img-box">
-  <img src="foto-phoenix.jpg" alt="Апарат за мултиполярна радиочестота и лифтинг на лице и тяло Ópphalo Phoenix+">
-
+            <img src="foto-phoenix.jpg" alt="Професионален апарат за радиочестотен лифтинг и диатермия Ópphalo Phoenix+">
         </div>
         
-        <!-- Кратко инфо и Технически данни -->
         <div class="product-info">
-            <div class="product-badge">Професионална Радиочестота</div>
-            <h1>Phoenix+</h1>
-            <p>Phoenix+ е иновативна мултиполярна радиочестотна система, създадена за постигане на максимални резултати при неоперативен лифтинг и регенерация на кожата. Апаратът доставя прецизно контролирана топлинна енергия в дълбоките слоеве на дермата, което незабавно свива колагеновите нишки и стимулира фибробластите да произвеждат нов, здрав колаген.</p>
+            <div class="product-badge">Радиочестота RF500 • Диатермия • Фотостимулация</div>
+            <h1>Phoenix+ — Нашата Радиочестота</h1>
+
+            <p><strong>Phoenix+</strong> прилага високочестотни електромагнитни вълни върху кожата по напълно контролиран начин. Тези вълни проникват в дълбоките слоеве (дермата и подкожната тъкан), генерирайки безопасна вътрешна топлина.</p>
+            
+            <p>Това загряване стимулира активността на фибробластите (клетките, отговорни за производството на колаген и еластин), насърчава тъканната регенерация и видимо подобрява плътността, еластичността и текстурата на кожата. Техниката е изцяло <strong>неинвазивна</strong> — не изисква разрези или анестезия и позволява провеждането на процедури без дълъг възстановителен период.</p>
             
             <table class="specs-table">
                 <tr>
-                    <td>Тип енергия:</td>
-                    <td>Мултиполярна Радиочестотна (RF)</td>
+                    <td>Технологии:</td>
+                    <td><span>Капацитивна, Резистивна и Биполярна диатермия</span></td>
                 </tr>
                 <tr>
-                    <td>Основна цел:</td>
-                    <td><span>Дълбоки бръчки / Стягане на кожата</span></td>
+                    <td>Допълнителна терапия:</td>
+                    <td><span>Фототерапия / Фотостимулация (LED)</span></td>
                 </tr>
                 <tr>
-                    <td>Зони на третиране:</td>
-                    <td><span>Лице, шия, деколте и тяло</span></td>
+                    <td>Нови електроди:</td>
+                    <td>Капилярен (за скалп) и Орбикуларен (околоочен)</td>
                 </tr>
                 <tr>
-                    <td>Ефекти:</td>
-                    <td>Стимулиране на еластин и колаген</td>
+                    <td>Възвратна плоча:</td>
+                    <td>Технология Soothesoft с приятно затопляне</td>
                 </tr>
                 <tr>
-                    <td>Контрол на температурата:</td>
-                    <td>Вградена защита срещу прегряване</td>
+                    <td>Специални програми:</td>
+                    <td>Лицеви, Телесни, Капилярни и Свободен режим</td>
                 </tr>
             </table>
             
-            <a href="index.html#contact" class="action-btn">Направи запитване за наем / покупка</a>
+            <a href="index.html#contact" class="action-btn">Направи запитване за наем / лизинг / покупка</a>
         </div>
     </div>
 
-    <!-- ДЕТАЙЛНО ОПИСАНИЕ С ПРЕДИМСТВА -->
+    <!-- ЗАЩО ДА ИЗБЕРЕТЕ PHOENIX+ -->
+    <div class="feature-wrapper">
+        <div class="feature-box">
+            <div class="feature-img">
+                <img src="phoenix-display.webp" alt="Радиочестотен апарат Ópphalo Phoenix+">
+            </div>
+            <div>
+                <h2>Защо да изберете <span>Phoenix+</span>?</h2>
+                <p>С <strong>Phoenix RF500+</strong> можете да предлагате пълна гама процедури за тяло и лице — стягане, контуриране, намаляване на целулита, подобряване на тонуса и текстурата на кожата — без хирургическа намеса и с минимално време за възстановяване.</p>
+                <p>Това разширява менюто ви от услуги, привлича широка аудитория и изгражда лоялност сред клиентите, търсещи естествени и безопасни резултати.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Мултифункционална платформа в една единствена система</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Висока стабилност и прецизен контрол на радиочестотата</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Инженерство, фокусирано върху надеждност и дълъг експлоатационен живот</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЗА КАКВО ЩЕ ГО ИЗПОЛЗВАТЕ -->
     <div class="details-section">
-        <h2>Резултати и Предимства</h2>
+        <h2>За какво ще го използвате?</h2>
+        <p class="section-subtitle">Четири синергични технологии в едно устройство за цялостно подмладяване на лицето и ремоделиране на тялото.</p>
         <div class="details-grid">
-            
             <div class="detail-card">
-                <i class="fa-solid fa-face-smile-beam"></i>
-                <h3>Незабавен Лифтинг</h3>
-                <p>Ефектът от стягането се забелязва още след първата терапия поради термо-свиването на колагеновите структури, което прави кожата видимо по-плътна.</p>
+                <img class="uso-photo" src="phoenix-uso1.webp" alt="Капацитивна диатермия Phoenix+">
+                <div class="method-tag">Лице • Колаген</div>
+                <h3>Капацитивна диатермия</h3>
+                <p>Стимулира производството на колаген, идеална за лицеви терапии, изглажда бръчките и фините линии с незабавни и дълготрайни резултати.</p>
             </div>
-
             <div class="detail-card">
-                <i class="fa-solid fa-wand-magic-sparkles"></i>
-                <h3>Регенерация в дълбочина</h3>
-                <p>Дългосрочните резултати се разгръщат в рамките на няколко седмици след процедурите благодарение на активирания процес по естествен неоколагенез.</p>
+                <img class="uso-photo" src="phoenix-uso2.webp" alt="Резистивна диатермия Phoenix+">
+                <div class="method-tag">Тяло • Целулит</div>
+                <h3>Резистивна диатермия</h3>
+                <p>Разработена за намаляване на мастните натрупвания и целулита — перфектна технология за оформяне, скулптуриране и тонизиране на тялото.</p>
             </div>
-
             <div class="detail-card">
-                <i class="fa-solid fa-circle-check"></i>
-                <h3>Без възстановителен период</h3>
-                <p>Процедурата е напълно комфортна и приятна за клиента, усеща се само леко затопляне. Веднага след терапията може да се върне към ежедневните си задачи.</p>
+                <img class="uso-photo" src="phoenix-uso3.webp" alt="Биполярна резистивна диатермия Phoenix+">
+                <div class="method-tag">Лице и Тяло • Контур</div>
+                <h3>Биполярна резистивна диатермия</h3>
+                <p>Отлична за ремоделиране на лице и тяло — биполярната радиочестота подобрява текстурата на кожата, стяга и дефинира контурите.</p>
             </div>
+            <div class="detail-card">
+                <img class="uso-photo" src="phoenix-uso4.webp" alt="Фототерапия и фотостимулация Phoenix+">
+                <div class="method-tag">LED • Регенерация</div>
+                <h3>Фототерапия / Фотостимулация</h3>
+                <p>Действа активно за подмладяване на лицето и редуциране на целулита, без никакъв дискомфорт или странични ефекти.</p>
+            </div>
+        </div>
+    </div>
 
+    <!-- СПЕЦИАЛНИ ПРОГРАМИ И ПОЛЗИ -->
+    <div class="details-section">
+        <h2>Специални програми и ползи</h2>
+        <div class="details-grid">
+            <div class="detail-card">
+                <i class="fa-regular fa-face-smile"></i>
+                <h3>Лицева програма</h3>
+                <p>Подмладена, по-стегната и сияйна кожа; видимо намалява бръчките и фините линии и подобрява тонуса и еластичността на кожата.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-person-rays"></i>
+                <h3>Ефейтор (Тяло)</h3>
+                <p>Намалява целулита и отпуснатата кожа, което води до по-стегната, гладка и равна повърхност, както и до намаляване на обема на тялото.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Капилярен</h3>
+                <p>Той стимулира кръвообращението и клетъчната активност, като по този начин стимулира растежа на косата.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-sliders"></i>
+                <h3>Книга (Свободен режим)</h3>
+                <p>Можете да конфигурирате всеки параметър според нуждите на клиента за напълно индивидуални протоколи.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- С НАЙ-НОВОТО В РАДИОЧЕСТОТАТА -->
+    <div class="details-section">
+        <h2>С най-новото в радиочестотата</h2>
+        <p class="section-subtitle">Модернизирани аксесоари и интелигентен интерфейс за максимален комфорт на специалиста и клиента.</p>
+        <div class="details-grid">
+            <div class="detail-card">
+                <img class="uso-photo" src="phoenix-new1.webp" alt="Интуитивен софтуер Phoenix+">
+                <div class="method-tag">Интерфейс</div>
+                <h3>Интуитивен и по-лесен за ползване софтуер</h3>
+                <p>Проектиран да улесни лечението по бърз и лесен начин, с директен достъп до всички програми и настройки.</p>
+            </div>
+            <div class="detail-card">
+                <img class="uso-photo" src="phoenix-new2.webp" alt="Нови електроди Капилярен и орбикуларен Phoenix+">
+                <div class="method-tag">Аксесоари</div>
+                <h3>Нови електроди: Капилярен и орбикуларен</h3>
+                <p>Със специфични програми и прецизни накрайници, адаптирани за всяка зона на третиране (включително околоочен контур и скалп).</p>
+            </div>
+            <div class="detail-card">
+                <img class="uso-photo" src="phoenix-new3.webp" alt="Връщаща плоча Soothesoft Phoenix+">
+                <div class="method-tag">Комфорт</div>
+                <h3>Връщаща плоча с технология Soothesoft</h3>
+                <p>Топлината ѝ осигурява изключителен термичен комфорт и приятно усещане за вашите клиенти по време на цялата процедура.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ГАЛЕРИЯ -->
+    <div class="details-section">
+        <h2>Галерия Phoenix+</h2>
+        <div class="gallery-grid">
+            <img src="phoenix-g1.webp" alt="Апарат Phoenix+ изглед 1">
+            <img src="phoenix-g2.webp" alt="Апарат Phoenix+ изглед 2">
+            <img src="phoenix-g3.webp" alt="Апарат Phoenix+ изглед 3">
+            <img src="phoenix-g4.webp" alt="Апарат Phoenix+ изглед 4">
+        </div>
+    </div>
+
+    <!-- БАНЕР ЗА ФИНАНСИРАНЕ -->
+    <div class="finance-banner">
+        <div class="finance-inner">
+            <div class="finance-text">
+                <h3>Знаете ли, че можете да финансирате или наемете вашия Phoenix+?</h3>
+                <p>Попитайте ни за нашите гъвкави опции за наем, лизинг и покупка — ще адаптираме инвестицията към вашия салон или клиника.</p>
+            </div>
+            <a href="index.html#contact" class="finance-btn">Свържете се с нас</a>
         </div>
     </div>
 
     <!-- ФУТЪР -->
     <footer>
-        <p>© 2026 Опфало България. Всички права запазени. Официален представител на Óphalo Испания.</p>
+        © 2026 Опфало България. Всички права запазени. Официален представител на Ópphalo Испания.
     </footer>
 
 </body>
 </html>
-
