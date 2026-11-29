@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ephyra - Платформа за хидродермабразио и грижа за лице | Опфало България</title>
-    <meta name="description" content="Мултифункционален козметичен апарат Ephyra от Ópphalo. Комбинира водно дермабразио, хидрогенирана вода и галванични микротокове за дълбоко почистване и хидратация на лице.">
+    <title>Ephyra - Хидродермабразио, Водородна Вода и Галванична Терапия | Опфало България</title>
+    <meta name="description" content="Професионална платформа за лице Ephyra от Ópphalo, съчетаваща хидродермабразио (Aqua Peel), вода обогатена с водород и галванична терапия. Продажба, наем и сервиз в България.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.opfalo.com/ephyra.html">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    <link rel="canonical" href="https://opfalo.com">
+    <link rel="stylesheet" href="https://cloudflare.com">
     <style>
         body { background-color: #020617; color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; scroll-behavior: smooth; }
         a { text-decoration: none; transition: all 0.2s; }
@@ -27,37 +26,58 @@
 
         /* ОСНОВЕН БЛОК ПРОДУКТ */
         .product-container { max-width: 1200px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; }
-        .product-img-box { background-color: #ffffff; border-radius: 16px; padding: 30px; display: flex; align-items: center; justify-content: center; border: 1px solid #1e293b; min-height: 400px; }
-        .product-img-box img { max-width: 100%; max-height: 400px; object-fit: contain; }
+        .product-img-box { background-color: #ffffff; border-radius: 16px; padding: 30px; display: flex; align-items: center; justify-content: center; border: 1px solid #1e293b; min-height: 420px; }
+        .product-img-box img { max-width: 100%; max-height: 420px; object-fit: contain; }
         
-        .product-info h1 { font-size: 36px; font-weight: 800; color: white; margin: 0 0 10px 0; }
-        .product-badge { display: inline-block; padding: 4px 12px; background-color: rgba(6, 182, 212, 0.1); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 9999px; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 20px; }
-        .product-info p { color: #94a3b8; font-size: 15px; line-height: 1.7; margin-bottom: 25px; text-align: justify; }
+        .product-info h1 { font-size: 36px; font-weight: 800; color: white; margin: 0 0 12px 0; line-height: 1.2; }
+        .product-badge { display: inline-block; padding: 4px 12px; background-color: rgba(6, 182, 212, 0.1); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); border-radius: 9999px; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 18px; }
+        .product-info p { color: #94a3b8; font-size: 15px; line-height: 1.7; margin-bottom: 18px; text-align: justify; }
 
         /* СПЕЦИФИКАЦИИ */
-        .specs-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; background-color: #0f172a; border: 1px solid #1e293b; border-radius: 8px; overflow: hidden; }
+        .specs-table { width: 100%; border-collapse: collapse; margin: 25px 0 30px 0; background-color: #0f172a; border: 1px solid #1e293b; border-radius: 8px; overflow: hidden; }
         .specs-table tr { border-bottom: 1px solid #1e293b; }
         .specs-table tr:last-child { border-bottom: none; }
         .specs-table td { padding: 14px 20px; font-size: 14px; color: #cbd5e1; }
-        .specs-table td:first-child { font-weight: 700; color: #94a3b8; width: 40%; }
+        .specs-table td:first-child { font-weight: 700; color: #94a3b8; width: 42%; }
         .specs-table td span { color: #22d3ee; font-weight: 600; }
 
         .action-btn { display: inline-block; width: 100%; text-align: center; background: linear-gradient(to right, #06b6d4, #3b82f6); color: white; font-weight: 700; padding: 16px; border: none; border-radius: 6px; text-transform: uppercase; font-size: 14px; letter-spacing: 0.5px; box-sizing: border-box; }
         .action-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4); }
 
-        /* ДЕТАЙЛНО ОПИСАНИЕ */
-        .details-section { max-width: 1200px; margin: 60px auto; padding: 0 20px; border-top: 1px solid #1e293b; padding-top: 40px; }
-        .details-section h2 { font-size: 24px; color: white; text-transform: uppercase; margin-bottom: 25px; }
-        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
-        .detail-card { background-color: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 25px; text-align: left; }
-        .detail-card i { font-size: 28px; color: #22d3ee; margin-bottom: 15px; }
+        /* АКЦЕНТ БАНЕР */
+        .feature-wrapper { max-width: 1200px; margin: 50px auto 0 auto; padding: 0 20px; }
+        .feature-box { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1px solid #334155; border-radius: 16px; padding: 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; align-items: center; }
+        .feature-box h2 { font-size: 26px; color: white; margin: 0 0 15px 0; line-height: 1.3; }
+        .feature-box h2 span { color: #22d3ee; }
+        .feature-box p { color: #cbd5e1; font-size: 15px; line-height: 1.7; margin: 0 0 14px 0; }
+        .feature-list { list-style: none; padding: 0; margin: 10px 0 0 0; }
+        .feature-list li { color: #e2e8f0; font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }
+        .feature-list li i { color: #22d3ee; font-size: 18px; }
+
+        /* СЕКЦИИ С ИНФОРМАЦИЯ */
+        .details-section { max-width: 1200px; margin: 60px auto; padding: 40px 20px 0 20px; border-top: 1px solid #1e293b; }
+        .details-section h2 { font-size: 24px; color: white; text-transform: uppercase; margin: 0 0 12px 0; }
+        .section-subtitle { color: #94a3b8; font-size: 15px; line-height: 1.6; margin: 0 0 30px 0; max-width: 850px; }
+        
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+        .detail-card { background-color: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 28px; text-align: left; }
+        .detail-card i { font-size: 32px; color: #22d3ee; margin-bottom: 16px; }
+        .detail-card .method-tag { display: inline-block; font-size: 11px; font-weight: 700; color: #22d3ee; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
         .detail-card h3 { color: white; font-size: 18px; margin: 0 0 10px 0; }
-        .detail-card p { color: #94a3b8; font-size: 13.5px; line-height: 1.5; margin: 0; }
+        .detail-card p { color: #94a3b8; font-size: 14px; line-height: 1.6; margin: 0; }
+
+        /* ФИНАНСИРАНЕ БАНЕР */
+        .finance-banner { max-width: 1200px; margin: 60px auto 0 auto; padding: 0 20px; }
+        .finance-inner { background: linear-gradient(90deg, #0284c7 0%, #06b6d4 100%); border-radius: 16px; padding: 35px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+        .finance-text h3 { color: white; font-size: 24px; margin: 0 0 8px 0; }
+        .finance-text p { color: #e0f2fe; font-size: 15px; margin: 0; }
+        .finance-btn { background-color: #020617; color: white; padding: 14px 28px; border-radius: 8px; font-weight: 700; font-size: 14px; text-transform: uppercase; white-space: nowrap; }
+        .finance-btn:hover { background-color: #0f172a; transform: translateY(-2px); }
 
         footer { background-color: #020617; border-top: 1px solid #1e293b; text-align: center; padding: 25px 20px; color: #64748b; font-size: 12px; margin-top: 60px; }
         @media (max-width: 768px) {
-            body { padding: 0; }
-            .product-container { grid-template-columns: 1fr; gap: 30px; margin: 20px auto; }
+            .product-info h1 { font-size: 28px; }
+            .finance-inner { padding: 25px; }
         }
     </style>
 </head>
@@ -76,72 +96,141 @@
 
     <!-- ОСНОВЕН БЛОК ПРОДУКТ -->
     <div class="product-container">
-        <!-- Снимка -->
         <div class="product-img-box">
-<img src="foto-ephyra.jpg" alt="Мултифункционална козметична платформа за водно дермабразио и хидратация на лице Ópphalo Ephyra">
-
+            <img src="foto-ephyra.jpg" alt="Професионален козметичен апарат за хидродермабразио и галванична терапия Ópphalo Ephyra">
         </div>
         
-        <!-- Кратко инфо и Технически данни -->
         <div class="product-info">
-            <div class="product-badge">Мултифункционална грижа за лице</div>
-            <h1>Козметичен апарат Ephyra Ópphalo - Интелигентна Дермална терапия</h1>
-            <p>Ephyra Ópphalo е иновативна многофункционална платформа, проектирана за провеждане на дълбоки и комплексни процедури за лице. Системата успешно комбинира модерна хидроексфолиация, дълбоко подхранване и клетъчна стимулация. Апаратът осигурява пълен спектър от дермални грижи — от прецизно почистване на порите до силно изразен анти-ейдж и лифтинг ефект, гарантиращ незабавен блясък и регенерация на кожата.</p>
-          
+            <div class="product-badge">Хидродермабразио • Водородна Вода • Галванична Терапия</div>
+            <h1>Ephyra — Нашата Комбинирана Терапия</h1>
+
+            <p><strong>Ephyra</strong> е система от най-ново поколение, която използва <strong>хидродермабразио в комбинация с галванична енергия</strong> за дълбоко почистване на кожата и улесняване на проникването на активни разтвори, оптимизирайки професионалната грижа за лицето.</p>
+            
+            <p>След дълбокото почистване апаратът подпомага <strong>подхранването на кожата, подобрява задържането на влага и засилва абсорбцията на активните съставки</strong>, допринасяйки за цялостно освежаване, гладкост и сияен вид без агресивни процедури.</p>
+            
             <table class="specs-table">
                 <tr>
-                    <td>Тип апарат:</td>
-                    <td><span>Мултифункционална дермална система</span></td>
+                    <td>3 технологии в 1:</td>
+                    <td><span>Aqua Peel, Водородна вода и Галванична терапия</span></td>
                 </tr>
                 <tr>
-                    <td>Основни функции:</td>
-                    <td><span>Хидропилинг, Кислородна терапия, Ултразвук</span></td>
+                    <td>Основно действие:</td>
+                    <td><span>Дълбоко почистване, ексфолиация и хидратация</span></td>
                 </tr>
                 <tr>
-                    <td>Третирани проблеми:</td>
-                    <td>Замърсявания, фини бръчки, дехидратация, сив тен</td>
+                    <td>Галванична енергия:</td>
+                    <td>Максимално проникване на козметични серуми</td>
                 </tr>
                 <tr>
-                    <td>Предимство:</td>
-                    <td>Индивидуални протоколи за всеки тип кожа</td>
+                    <td>Специални програми:</td>
+                    <td>Лице, Тяло, Капилярна (скалп) и Свободен режим</td>
+                </tr>
+                <tr>
+                    <td>Подходящ за:</td>
+                    <td>Всички типове кожа през цялата година</td>
                 </tr>
             </table>
-            
-            <a href="index.html#contact" class="action-btn">Направи запитване за наем / покупка</a>
+            <a href="index.html#contact" class="action-btn">Направи запитване за наем / лизинг / покупка</a>
         </div>
     </div>
 
-    <!-- ДЕТАЙЛНО ОПИСАНИЕ С ПРЕДИМСТВА -->
+    <!-- ЗАЩО ДА ИЗБЕРЕТЕ EPHYRA -->
+    <div class="feature-wrapper">
+        <div class="feature-box">
+            <div>
+                <h2>Защо да изберете <span>Ephyra</span>?</h2>
+                <p><strong>Ephyra</strong> е проектиран да предложи на естетичните професионалисти универсално, персонализирано и цялостно решение за грижа за кожата.</p>
+                <p>Комбинацията от <strong>хидродермабразио, вода обогатена с водород и галванична терапия</strong> позволява всеки протокол да бъде прецизно адаптиран към специфичните нужди на всеки тип кожа.</p>
+            </div>
+            <div>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Индивидуално персонализиране на всеки протокол</li>
+                    <li><i class="fa-solid fa-check-circle"></i> 3 синергични технологии в една единствена система</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Разширява менюто от целогодишни процедури във вашия салон</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Щадяща, неинвазивна грижа без възстановителен период</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3 ТЕХНОЛОГИИ. ЕДНА ЦЕЛ -->
     <div class="details-section">
-        <h2>Ключови Технологични Предимства</h2>
+        <h2>3 технологии. Една цел</h2>
+        <p class="section-subtitle">Пълна грижа за почистване, хидратация и подмладяване с индивидуален подход към всеки клиент.</p>
         <div class="details-grid">
-            
+            <div class="detail-card">
+                <i class="fa-solid fa-droplet"></i>
+                <div class="method-tag">Технология 01</div>
+                <h3>Aqua Peel (Хидродермабразио)</h3>
+                <p>Дълбоко почистване, нежна ексфолиация и хидратация в една процедура. Помага за премахване на замърсяванията и мъртвите клетки, запазвайки естествения баланс на кожата.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-water"></i>
+                <div class="method-tag">Технология 02</div>
+                <h3>Вода, обогатена с водород</h3>
+                <p>Осигурява ефективно и щадящо антиоксидантно почистване, разтваря замърсяванията в порите и оставя усещане за свежест и сияен тен.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <div class="method-tag">Технология 03</div>
+                <h3>Галванична терапия</h3>
+                <p>Стимулира проникването на активните козметични съставки в дълбочина и подсилва хидратиращата и възстановяваща фаза на процедурата.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- СПЕЦИАЛНИ ПРОГРАМИ И ПОЛЗИ -->
+    <div class="details-section">
+        <h2>Специални програми и предимства на Ephyra</h2>
+        <div class="details-grid">
+            <div class="detail-card">
+                <i class="fa-regular fa-face-smile"></i>
+                <h3>Програма „Лице“</h3>
+                <p>Насърчава хидратацията, оксигенацията и абсорбцията на активни съставки. Помага за намаляване на бръчките и фините линии, осигурявайки лифтинг ефект.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-person-rays"></i>
+                <h3>Програма „Тяло“</h3>
+                <p>Ефективно третира зони от тялото (гръб, деколте), засегнати от замърсявания и запушени пори.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Капилярна програма</h3>
+                <p>Стимулира и подготвя скалпа за терапии против косопад и за укрепване на косата.</p>
+            </div>
+            <div class="detail-card">
+                <i class="fa-solid fa-sliders"></i>
+                <h3>Свободен режим (Book)</h3>
+                <p>Можете да конфигурирате всяка настройка спрямо индивидуалните нужди на кожата на клиента.</p>
+            </div>
             <div class="detail-card">
                 <i class="fa-solid fa-wand-magic-sparkles"></i>
-                <h3>Дълбока хидроексфолиация</h3>
-                <p>Нежно и ефективно премахва мъртвия слой клетки, като едновременно с това влива специализирани активни серуми дълбоко в дермата.</p>
+                <h3>Бустер ефект (Booster)</h3>
+                <p>Многократно засилва усвояването и проникването на активните козметични серуми в кожата.</p>
             </div>
-
             <div class="detail-card">
-                <i class="fa-solid fa-wind"></i>
-                <h3>Оксигенация и блясък</h3>
-                <p>Насища клетките с чист кислород, подобрява микроциркулацията и незабавно освежава тена, премахвайки следите от умора.</p>
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Неинвазивен и универсален</h3>
+                <p>Професионална, щадяща кожата терапия без агресивна намеса — три комбинирани технологии за всеки тип кожа.</p>
             </div>
+        </div>
+    </div>
 
-            <div class="detail-card">
-                <i class="fa-solid fa-face-smile"></i>
-                <h3>Неоперативен лифтинг</h3>
-                <p>Стимулира мускулния тонус на лицето чрез микротокове, стяга отпуснатата кожа и помага за по-ясно дефиниране на лицевия контур.</p>
+    <!-- БАНЕР ЗА ФИНАНСИРАНЕ -->
+    <div class="finance-banner">
+        <div class="finance-inner">
+            <div class="finance-text">
+                <h3>Знаете ли, че можете да финансирате или наемете вашия Ephyra?</h3>
+                <p>Попитайте ни за нашите гъвкави опции за наем, лизинг и покупка — ще адаптираме инвестицията към вашия салон или клиника.</p>
             </div>
-
+            <a href="index.html#contact" class="finance-btn">Свържете се с нас</a>
         </div>
     </div>
 
     <!-- ФУТЪР -->
     <footer>
-        &copy; 2026 Опфало България. Всички права запазени.
+        © 2026 Опфало България. Всички права запазени. Официален представител на Ópphalo Испания.
     </footer>
 
 </body>
 </html>
-
